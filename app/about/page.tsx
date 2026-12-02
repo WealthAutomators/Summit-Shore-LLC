@@ -27,7 +27,7 @@ export default function AboutPage() {
               entertaining, outdoor spaces, travel, and the everyday wardrobe.
             </p>
             <p className="mt-4">
-              We look for pieces that are useful, well made, and easy to live with. The East Quogue
+              We look for pieces that are useful, well made, and easy to live with. The coastal
               setting informs an atmosphere of light, ease, and understated coastal life. It is a
               point of view, not a theme.
             </p>
