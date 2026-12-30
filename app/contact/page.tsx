@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { businessAddress } from "@/data/business-address";
 import { company } from "@/data/company";
 import { PageHero } from "@/components/ui/page-layout";
 import { Container } from "@/components/ui/container";
@@ -8,7 +9,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { Button } from "@/components/ui/button";
-import { Mail, CheckCircle } from "lucide-react";
+import { Mail, MapPin, CheckCircle } from "lucide-react";
 
 export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
@@ -41,6 +42,17 @@ export default function ContactPage() {
                   <a href={`mailto:${company.email}`} className="text-sm hover:text-primary">
                     {company.email}
                   </a>
+                </div>
+              </div>
+              <div className="flex items-start gap-4">
+                <MapPin className="mt-1 h-4 w-4 text-primary" />
+                <div>
+                  <p className="text-[11px] uppercase tracking-[0.16em] text-muted-foreground">Address</p>
+                  <p className="text-sm leading-relaxed">
+                    {businessAddress.street}
+                    <br />
+                    {businessAddress.city}, {businessAddress.state} {businessAddress.zip}
+                  </p>
                 </div>
               </div>
             </div>
